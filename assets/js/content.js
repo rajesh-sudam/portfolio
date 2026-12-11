@@ -17,7 +17,7 @@ const PROFILE = {
     email: "rajeshsudam21@gmail.com",
     github: "https://github.com/rajesh-sudam",
     linkedin: "https://www.linkedin.com/in/rajesh-sudam/",
-    cv: "assets/Rajesh-Sudam-CV.pdf",
+    cv: "assets/Rajesh_Sudam_CV.pdf",
     lastUpdated: "December 2026"
   },
 
