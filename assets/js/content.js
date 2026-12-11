@@ -37,7 +37,7 @@ const PROFILE = {
     intro:
       "I'm Rajesh, an AI and software professional in Limerick. Since 2022 I've built backend services, checked the quality of AI training data and researched how to compress text with large language models. Today I teach software engineering at the University of Limerick while looking for my next permanent role.",
     primaryCta: { label: "See my work", href: "#projects" },
-    secondaryCta: { label: "Download CV", href: "assets/Rajesh-Sudam-CV.pdf", download: true },
+    secondaryCta: { label: "Download CV", href: "assets/Rajesh_Sudam_CV.pdf", download: true },
     facts: ["Based in Limerick", "Stamp 1G — full right to work", "MSc First Class"]
   },
 
