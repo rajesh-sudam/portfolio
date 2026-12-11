@@ -111,7 +111,7 @@ const PROFILE = {
     note: "Five roles across teaching, research, data quality and software engineering.",
     jobs: [
       {
-        role: "Teaching Assistant, Immersive Software Engineering (ISE)",
+        role: "Research/Teaching Assistant, Immersive Software Engineering (ISE)",
         org: "University of Limerick",
         location: "Limerick, Ireland",
         start: "Aug 2026",
@@ -128,7 +128,7 @@ const PROFILE = {
         tags: ["Teaching", "AI labs", "IT support", "Inventory"]
       },
       {
-        role: "Graduate Teaching Assistant (Research)",
+        role: "Graduate Teaching Assistant (PT)",
         org: "University of Galway",
         location: "Galway, Ireland",
         start: "Jan 2025",
@@ -143,7 +143,7 @@ const PROFILE = {
         tags: ["NLP research", "Python", "Teaching", "Evaluation"]
       },
       {
-        role: "Associate Analyst — AI Data Quality (Contract)",
+        role: "Associate Analyst — AI Data Quality",
         org: "GlobalLogic",
         location: "India",
         start: "Sep 2023",
@@ -159,7 +159,7 @@ const PROFILE = {
         tags: ["Data quality", "Annotation", "pandas", "Root-cause analysis"]
       },
       {
-        role: "Intern Software Developer",
+        role: "Software Developer",
         org: "Hitachi Vantara",
         location: "India",
         start: "Jan 2023",
