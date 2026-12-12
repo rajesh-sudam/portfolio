@@ -8,7 +8,7 @@ I enjoy solving technical problems, exploring cybersecurity, building software s
 
 ### 🌐 Connect With Me
 
-- **Portfolio:** [rajesh-sudam.github.io/portfolio](https://rajesh-sudam.github.io/portfolio/)
+- **Portfolio:** [Portfolio Website](https://rajesh-sudam.github.io/portfolio/)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/rajesh-sudam/)
 - **GitHub:** [Explore my repositories](https://github.com/rajesh-sudam)
 - **Email:** rajeshsudam21@gmail.com
