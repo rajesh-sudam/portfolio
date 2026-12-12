@@ -1,89 +1,51 @@
-# Rajesh Sudam — Portfolio
+# Hi, I'm Rajesh Sudam 👋
 
+### IT Support | Cybersecurity | Software Development | AI
 
-Then open <http://localhost:8000>.
+I'm an IT professional with a Master's degree in Computer Science (Cybersecurity & AI).
 
-If you prefer Node:
+I enjoy solving technical problems, exploring cybersecurity, building software solutions and learning how emerging technologies can make a real-world impact.
 
-```bash
-npx serve .
-```
+### 🌐 Connect With Me
 
-## Edit the content
+- **Portfolio:** [rajesh-sudam.github.io/portfolio](https://rajesh-sudam.github.io/portfolio/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/rajesh-sudam/)
+- **GitHub:** [Explore my repositories](https://github.com/rajesh-sudam)
+- **Email:** rajeshsudam21@gmail.com
 
-Everything you would normally change lives in **`assets/js/content.js`**. Open it in any text editor. Each section is a JavaScript object with plain text in quote marks. Change the text, keep the commas and brackets, save, and refresh the page.
+### 🛠️ Technologies & Tools
 
-| What you want to change | Where in `content.js` |
-| --- | --- |
-| Name, email, location, LinkedIn, GitHub, CV path | `PROFILE.meta` |
-| Hero headline, intro, buttons, quick facts | `PROFILE.hero` |
-| Terminal lines in the hero | `PROFILE.terminal.lines` |
-| The scrolling status strip | `PROFILE.ticker` |
-| The four at-a-glance numbers | `PROFILE.stats` |
-| About text and the four "what I do" cards | `PROFILE.about` |
-| Jobs (add a new one at the top of the list) | `PROFILE.experience.jobs` |
-| Projects and the workbench concept | `PROFILE.projects` |
-| Skills groups | `PROFILE.skills.groups` |
-| Degrees, certifications, achievements | `PROFILE.education` |
-| Freelance services | `PROFILE.services` |
-| Contact heading, links and work-authorisation note | `PROFILE.contact` |
-| Footer line and status | `PROFILE.footer` |
+**Programming & Development**
+- Python, Java, JavaScript, TypeScript, SQL
+- React, Next.js, Node.js, Spring Boot
+- REST APIs, PostgreSQL, MySQL
 
-To add a job, copy one `{ ... }` block inside `PROFILE.experience.jobs`, paste it at the top of the list, and edit the fields. The same pattern works for projects and skills.
+**Cybersecurity & Networking**
+- Wireshark, Nmap, Aircrack-ng
+- TCP/IP, DNS, DHCP, VLANs
+- Network Monitoring, Vulnerability Assessment
+- Kali Linux, Ubuntu
 
-## Replace the CV
+**Tools & Platforms**
+- Git, GitHub, Docker
+- Azure, GCP
+- Windows, Linux, VirtualBox
 
-The download button points to `assets/Rajesh-Sudam-CV.pdf`. Either replace that file with your latest PDF (keep the same filename), or update the three paths in `content.js`:
+### 🚀 Featured Projects & Research
 
-- `PROFILE.meta.cv`
-- `PROFILE.hero.secondaryCta.href`
-- the `CV` entry in `PROFILE.contact.links`
+- **ClaimsCompanion** – AI-powered claims assistance platform featuring conversational AI and Retrieval-Augmented Generation (RAG).
+- **Lossy Text Compression Using Genetic Algorithms** – Research combining genetic algorithms with LLM-guided operators. Presented at AICS 2025.
+- **WiFi Penetration Testing** – Explored wireless network security and vulnerability assessment using Aircrack-ng.
+- **Employee Management System** – Full-stack application using Spring Boot, PostgreSQL and Angular.
 
-The PDF included here is a clean, general two-page CV generated in December 2026. Replace it whenever you update your CV.
+Explore more projects on my [Portfolio Website](https://rajesh-sudam.github.io/portfolio/).
 
-## Change the default theme
+### 🏆 Achievements
 
-The site opens in **Paper** mode. The toggle in the header switches to **CRT** and remembers the choice in `localStorage`.
+- Winner – National AI Challenge 2026, TechIreland.
+- Published research at AICS 2025.
+- First Class Honours – MSc Computer Science (Cybersecurity & AI).
+- TryHackMe – Hands-on experience in Blue Team and SOC security paths.
+---
 
-To start in CRT mode instead, open `assets/js/app.js` and change:
-
-```js
-let savedTheme = "paper";
-```
-
-to:
-
-```js
-let savedTheme = "crt";
-```
-
-## Publish it
-
-The folder is already a complete static website. Upload it as-is to any static host:
-
-- **GitHub Pages:** push the folder to a repository, then enable Pages on the main branch.
-- **Netlify Drop:** drag the folder onto <https://app.netlify.com/drop>.
-- **Vercel / Cloudflare Pages:** import the folder; there is no build command and the output directory is the folder itself.
-
-No server, database or environment variables are required.
-
-## Notes
-
-- The LinkedIn URL in `content.js` (`linkedin.com/in/rajesh-sudam`) is the one from your draft — confirm it is correct before publishing.
-- Fonts (VT323 and IBM Plex Mono) load from Google Fonts. Offline, the site falls back to your system's monospace font.
-- The theme preference is the only thing stored, in `localStorage`. There are no trackers or cookies.
-- Accessibility: skip link, semantic headings, visible focus states, `prefers-reduced-motion` support and responsive layout down to small phones.
-- Files:
-
-```text
-rajesh-portfolio/
-├── index.html
-├── README.md
-└── assets/
-    ├── Rajesh-Sudam-CV.pdf
-    ├── favicon.svg
-    ├── css/styles.css
-    └── js/
-        ├── content.js   ← edit this
-        └── app.js       ← rendering and interactions
-```
+*Always learning. Always building. Always improving.*
