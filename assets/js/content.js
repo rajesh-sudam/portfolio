@@ -208,8 +208,8 @@ const PROFILE = {
         result:
           "Cut text from 8.000 to 1.767 bits per character — 77.9% smaller — on a 1 MB benchmark while Sentence-BERT similarity stayed at 0.95. In a 100-segment human check, 85% of outputs were rated equivalent or near-equivalent.",
         tags: ["Python", "GPT-2", "Genetic algorithms", "Sentence-BERT"],
-        link: "",
-        linkLabel: ""
+        link: "https://doi.org/10.5281/zenodo.19136061",
+        linkLabel: "View Publication"
       },
       {
         id: "02",
