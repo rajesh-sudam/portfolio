@@ -394,8 +394,8 @@ const PROFILE = {
         text: "Lossy Text Compression Using Genetic Algorithms with LLM-Guided Operators."
       },
       {
-        title: "IdeaLab participant",
-        text: "Received the President's Award for Innovation and Entrepreneurship."
+        title: "President's Award",
+        text: "Received the President's Award for Innovation and Entrepreneurship through IdeasLab."
       },
       {
         title: "Event Coordinator — Cybersecurity Society",
