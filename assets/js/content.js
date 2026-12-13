@@ -255,7 +255,22 @@ const PROFILE = {
         tags: ["Java", "Spring Boot", "PostgreSQL", "Angular"],
         link: "https://github.com/rajesh-sudam/Employee-Details",
         linkLabel: "View the code"
-      }
+      },
+      // {
+      //   id: "05",
+      //   status: "CyberSecurity",
+      //   statusType: "build",
+      //   title: "ML-Based Intrusion Detection System",
+      //   subtitle: "Spring Boot 3.1 · Java 17 · PostgreSQL · Angular",
+      //   problem: "Managing employee records in a spreadsheet does not scale.",
+      //   built:
+      //     "A Spring Boot REST API with a layered controller, repository and entity design, PostgreSQL storage and an Angular client.",
+      //   result:
+      //     "A working full-stack application with clean separation of concerns and a structure that is easy to extend.",
+      //   tags: ["Java", "Spring Boot", "PostgreSQL", "Angular"],
+      //   link: "https://github.com/rajesh-sudam/Employee-Details",
+      //   linkLabel: "View the code"
+      // }
     ],
     concept: {
       label: "On the workbench · concept, not finished",
