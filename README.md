@@ -22,7 +22,7 @@ I enjoy solving technical problems, exploring cybersecurity, building software s
 
 **Cybersecurity & Networking**
 - Wireshark, Nmap, Aircrack-ng
-- TCP/IP, DNS, DHCP, VLANs
+- TCP/IP, DNS, VLANs
 - Network Monitoring, Vulnerability Assessment
 - Kali Linux, Ubuntu
 
